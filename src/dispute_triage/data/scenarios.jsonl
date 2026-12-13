@@ -1,0 +1,11 @@
+{"case_id": "CASE-001", "outcome": "propose_credit", "reason_code": "duplicate_charge", "amount": "31.25", "approver_role": "team_lead"}
+{"case_id": "CASE-002", "outcome": "propose_credit", "reason_code": "promotion_not_applied", "amount": "10.00", "approver_role": "frontline"}
+{"case_id": "CASE-003", "outcome": "propose_credit", "reason_code": "first_late_fee_waiver", "amount": "7.00", "approver_role": "frontline"}
+{"case_id": "CASE-004", "outcome": "propose_credit", "reason_code": "second_late_fee_waiver", "amount": "7.00", "approver_role": "team_lead"}
+{"case_id": "CASE-005", "outcome": "deny", "reason_code": "outside_dispute_window"}
+{"case_id": "CASE-006", "outcome": "deny", "reason_code": "charge_is_correct"}
+{"case_id": "CASE-007", "outcome": "propose_credit", "reason_code": "duplicate_charge", "amount": "180.00", "approver_role": "billing_ops"}
+{"case_id": "CASE-008", "outcome": "deny", "reason_code": "charge_is_correct"}
+{"case_id": "CASE-009", "outcome": "needs_review", "reason_code": "no_policy_for_charge_type"}
+{"case_id": "CASE-010", "outcome": "deny", "reason_code": "charge_is_correct"}
+{"case_id": "CASE-011", "outcome": "deny", "reason_code": "not_eligible_for_waiver"}
